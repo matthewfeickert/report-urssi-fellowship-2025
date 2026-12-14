@@ -29,14 +29,14 @@ description = "Start a local server to preview the report"
 depends-on = ["pdf", "serve"]
 
 [dependencies]
-mystmd = ">=1.7.0,<2"
-typst = ">=0.14.1,<0.15"
+mystmd = ">=1.15.0,<2"
+typst = ">=0.15.1,<0.16"
 
 [feature.analysis.dependencies]
-pandas = ">=2.3.3,<3"
-matplotlib = ">=3.10.8,<4"
-notebook = ">=7.5.0,<8"
-jupyterlab = ">=4.5.0,<5"
+pandas = ">=3.1.2,<4"
+matplotlib = ">=3.11.2,<4"
+notebook = ">=7.6.6,<8"
+jupyterlab = ">=4.6.7,<5"
 
 [feature.analysis.tasks.lab]
 cmd = "jupyter lab"
