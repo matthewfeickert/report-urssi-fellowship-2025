@@ -15,6 +15,11 @@ downloads:
 ---
 # Matthew Feickert's 2025 URSSI Early-Career Fellowship Report
 
+:::{note} Amended 2026-12-14
+Updated to note the publication of the workshop materials in the Journal of Open Source Education (JOSE).
+DOI: [10.21105/​jose.00378](https://doi.org/10.21105/jose.00378).
+:::
+
 ## Project Overview
 
 As part of inaugural US Research Software Sustainability Institute (URSSI) Early-Career Fellow Matthew Feickert's fellowship research, Feickert developed open source educational material for a workshop series on creating reproducible software environments for scientific and artificial intelligence and machine learning (AI/ML) applications.
