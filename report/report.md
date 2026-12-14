@@ -54,8 +54,9 @@ TBD
 
 ### Research Products and Publications
 
-* Matthew Feickert, [Reproducible Machine Learning Workflows for Scientists](https://github.com/carpentries-incubator/reproducible-ml-workflows), 2025. DOI: [10.25080/​zenodo.17537698](https://doi.org/10.5281/zenodo.17537698)
 <!-- https://github.com/orgs/jupyter-book/discussions/2399#discussioncomment-14881997 -->
+* Feickert, M., (2026). [Reproducible Machine Learning Workflows for Scientists: A short course in best practices](https://jose.theoj.org/papers/10.21105/jose.00378). Journal of Open Source Education, 9(106), 378. December, 2026. DOI: [10.21105/​jose.00378]( https://doi.org/10.21105/jose.00378)
+* Matthew Feickert, [Reproducible Machine Learning Workflows for Scientists](https://github.com/carpentries-incubator/reproducible-ml-workflows), 2025. DOI: [10.25080/​zenodo.17537698](https://doi.org/10.5281/zenodo.17537698)
 * Matthew Feickert, Ruben Arts, John Kirkham, _[Reproducible Machine Learning Workflows for Scientists with Pixi](https://inspirehep.net/literature/3071594)_, Proceedings of 24th International SciPy Conference — SciPy 2025, July, 2025. DOI: [10.25080/​nwuf8465](https://doi.org/10.25080/nwuf8465)
 
 ### Contributions to Open Source Projects
@@ -107,7 +108,7 @@ Additionally, as not all national-level workshop participants brought their own 
 Under these conditions, all participants in the national-level workshop succeeded in executing CUDA accelerated ML workflows except for two, who had been delayed by technical difficulties earlier in the workshop.
 During the duration of the Fellowship project, [The Carpentries Lab](https://carpentries-lab.org/) was reviewing lesson submissions [by invitation only](https://github.com/carpentries-lab/reviews/blob/80deafff58555e8eae2944f7ee0506d7d737b48d/README.md#what-is-the-process-for-submitting-a-lesson-to-the-carpentries-lab).
 This, along with additional criteria discussed in @section_additional_funding, made it not possible to submit to The Carpentries Lab review process.
-The workshop materials will instead be submitted to the [Journal of Open Source Education](https://jose.theoj.org/) (JOSE).
+The workshop materials were instead submitted to the [Journal of Open Source Education](https://jose.theoj.org/) (JOSE) and published as [![DOI](https://jose.theoj.org/papers/10.21105/jose.00378/status.svg)](https://doi.org/10.21105/jose.00378).
 
 :::{table} Summary of project success evaluation metrics as defined in the Fellowship proposal.
 :label: evaluation_metrics
